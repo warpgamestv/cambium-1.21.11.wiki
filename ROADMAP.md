@@ -7,7 +7,7 @@ This document outlines the current development focus and future plans for Cambiu
 
 ### 1. The Material Registry
 Implementation of the intermediate items required for the "Ash Economy."
-- [ ] **Item:** `Bio-Composite Paste` (Raw mix of Ash + Clay/Binder).
+- [X] **Item:** `Bio-Composite Paste` (Raw mix of Ash + Clay/Binder).
 - [ ] **Item:** `Bio-Polymer` (Refined plastic component for advanced crafting).
 - [ ] **Asset:** Retexture `Organic Ash` to resemble carbon residue/powder.
 
