@@ -9,7 +9,7 @@
 ## Installation
 * **Loader:** Fabric
 * **Requires:** Fabric API
-* **Recommended:** JEI or EMI for recipe viewing.
+* **Recommended:** JEI for recipe viewing.
 
 ## Contributing
 Found a bug? Have a suggestion?
