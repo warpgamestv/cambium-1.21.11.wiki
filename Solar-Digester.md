@@ -8,7 +8,7 @@ The **Solar Digester** is the heart of the Cambium automation loop. It breaks do
 ## Usage
 ### Placement
 * Must have a clear view of the sky (transparent blocks like glass are allowed).
-* Efficiency drops during rain or night.
+* Stops working during rain or night.
 
 ### Inputs
 * **Valid Items:** Logs, Planks, Saplings, Leaves.
@@ -24,4 +24,3 @@ The **Solar Digester** is the heart of the Cambium automation loop. It breaks do
 | Hardness | 2.0 |
 | Tool | Axe |
 | Flammable | No |
-| Redstone | Comparator output based on inventory fullness |
