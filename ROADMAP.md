@@ -7,13 +7,13 @@ This document outlines the current development focus and future plans for Cambiu
 
 ### 1. The Material Registry
 Implementation of the intermediate items required for the "Ash Economy."
-- [ ] **Item:** `Bio-Composite Paste` (Raw mix of Ash + Clay/Binder).
-- [ ] **Item:** `Bio-Polymer` (Refined plastic component for advanced crafting).
-- [ ] **Asset:** Retexture `Organic Ash` to resemble carbon residue/powder.
+- [X] **Item:** `Bio-Composite Paste` (Raw mix of Ash + Clay/Binder).
+- [X] **Item:** `Bio-Polymer` (Refined plastic component for advanced crafting).
+- [X] **Asset:** Retexture `Organic Ash` to resemble carbon residue/powder.
 
 ### 2. Solar Digester Logic
 Refactoring the machine to support the new "Main Output vs. Byproduct" logic.
-- [ ] **Backend:** Update `SolarDigesterRecipe` class.
+- [X] **Backend:** Update `SolarDigesterRecipe` class.
     - *Input:* Log
     - *Main Output:* Charcoal (100% chance).
     - *Byproduct:* Organic Ash (Variable chance).
@@ -31,8 +31,8 @@ The bridge between physical fuel and Forge Energy (FE).
 
 ### 4. Crafting Integration
 Connecting the new items to the progression path.
-- [ ] **Recipe (Crafting):** `1x Organic Ash` + `1x Clay Ball` = `2x Bio-Composite Paste`.
-- [ ] **Recipe (Smelting):** `Bio-Composite Paste` -> `Bio-Polymer`.
+- [X] **Recipe (Crafting):** `1x Organic Ash` + `1x Clay Ball` = `2x Bio-Composite Paste`.
+- [X] **Recipe (Smelting):** `Bio-Composite Paste` -> `Bio-Polymer`.
 - [ ] **Progression Lock:** Update **Solar Digester** (or Lens) recipes to require `Bio-Polymer`, locking this tech behind the loop.
 
 ---
@@ -53,8 +53,8 @@ Energy generation alternatives that encourage nature preservation.
 ### Phase 4: "Grafting & Agriculture"
 Renewable resource generation without destruction.
 - **Grafting Mechanics:** Tool to graft mineral nodes onto vanilla trees.
-- **Mineral Fruits:** Trees slowly produce resource nuggets (Gold, Iron) instead of fruit.
-- **Verdant Soil:** High-tier soil crafted from Ash to boost growth rates.
+- **Resource Fruits:** Trees slowly produce fruit and drops the fruit.
+- [X] **Mineral Soil:** Soil crafted from Ash to boost growth rates.
 
 ### Phase 5: Architectural Aesthetics
 Solarpunk-themed building blocks.
