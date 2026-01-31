@@ -4,7 +4,7 @@ The **Solar Concentrator** is a high-heat processing machine that utilizes focus
 
 ## Obtaining
 
-The Solar Concentrator is crafted using **Biopolymer** and a **Biopolymer Casing**, with a **Solar Lens** to focus the light.
+The Solar Concentrator is crafted using **Biopolymer Casing**, with a **Solar Lens** to focus the light.
 
 **Crafting Recipe:**
 * **Top:** `Air` | `Solar Lens` | `Air`
