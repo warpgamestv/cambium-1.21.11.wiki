@@ -11,6 +11,15 @@
 * **Requires:** Fabric API
 * **Recommended:** JEI for recipe viewing.
 
+## Navigation
+- [Getting Started](Getting-Started)
+- [Living Materials](Living-Materials)
+- [Resource Trees](Resource-Trees)
+- Machines: [Solar Digester](Solar-Digester) | [Solar Concentrator](Solar-Concentrator)
+- [Mycelial Network](Mycelial-Network)
+- [Phloem Logistics](Phloem-Logistics)
+- [Photovoltaic Armor](Photovoltaic-Armor)
+
 ## Contributing
 Found a bug? Have a suggestion?
 [Click Here!](https://github.com/warpgamestv/cambium-1.21.11/issues)

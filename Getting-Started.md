@@ -13,7 +13,7 @@ The Digester does not burn coal. It "digests" organic matter using solar energy.
 3.  Wait for the internal buffer to fill.
 
 ### Step 3: Harvesting Byproducts
-As the Digester breaks down matter, it produces **Organic Ash**. This is not fuel—it is a nutrient base.
+As the Digester breaks down matter, it has a chance to produce **Organic Ash**. This is not fuel—it is a nutrient base.
 * *Collect at least 8 Organic Ash.*
 
 ### Step 4: Mineral Soil

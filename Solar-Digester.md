@@ -1,9 +1,7 @@
 # Solar Digester
 
-![Solar Digester Screenshot](link_to_your_image.png)
-
 ## Overview
-The **Solar Digester** is the heart of the Cambium automation loop. It breaks down complex organic blocks into **Organic Ash** and generates liquid Essence (planned feature).
+The **Solar Digester** is the heart of the Cambium automation loop. It breaks down complex organic blocks into **Organic Ash**.
 
 ## Usage
 ### Placement
@@ -15,8 +13,7 @@ The **Solar Digester** is the heart of the Cambium automation loop. It breaks do
 * **Catalysts:** Focusing Lenses (Optional).
 
 ### Outputs
-* **Primary:** None (Fluid generation planned).
-* **Byproduct:** [Organic Ash](Link_to_Page) (15% chance per operation).
+* **Byproduct:** [Organic Ash](Living-Materials) (15% chance per operation).
 
 ## Technical Details
 | Property | Value |
